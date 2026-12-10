@@ -1,7 +1,6 @@
 {
     "name": "pixelvide/laravel-url-shortener",
     "description": "Pixelvide URL Shortener",
-    "version": "2.3.0",
     "type": "package",
     "license": "GPL-3.0-or-later",
     "authors": [
